@@ -1,0 +1,22 @@
+{
+  "name": "mrvv-sav-ticketing",
+  "version": "1.0.0",
+  "description": "Outil de ticketing SAV pour MonRendezVousVeto — interface de gestion des tickets support cliniques vétérinaires.",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js,.jsx"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}
